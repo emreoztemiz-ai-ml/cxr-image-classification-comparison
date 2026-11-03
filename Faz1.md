@@ -4,6 +4,10 @@
 
 İlgili Görseller: dataset1_distribution.png, dataset2_distribution.png
 
+![Dataset 1 Sınıf Dağılımı](./dataset1_distribution.png)
+
+![Dataset 2 Sınıf Dağılımı](./dataset2_distribution.png)
+
 Faz 1 tebligatında istenen "Hangi sınıftan kaç veri olduğu" sorusuna nicel ve görsel bir cevap vermektir.
 
 Bu görseller, verilerin Python ortamında dinamik olarak sayılarak Matplotlib ve Seaborn kütüphaneleriyle haritalandığını kanıtlar.
@@ -12,7 +16,11 @@ Dağılım grafiklerinde gözlemlenen sınıf eşitsizliği (Örn: Dataset 1'de 
 
 ## 2. Görüntü Özellikleri, RGB/Grayscale Durumu ve Eksik Veri Analizi
 
-İlgili Görseller: dataset1_samples.png, dataset2_samples.jpg
+İlgili Görseller: dataset1_samples.png, dataset2_samples.png
+
+![Dataset 1 Örnek Görüntüler](./dataset1_samples.png)
+
+![Dataset 2 Örnek Görüntüler](./dataset2_samples.png)
 
 Faz 1 tebligatında istenen "Görüntü veri seti ise görüntülerin özellikleri, RGB mi? Grayscale mi? Görüntü boyutları nasıl? Eksik veri var mı?" sorularına kesin kanıtlar sunmaktır.
 
@@ -25,6 +33,10 @@ Eksik Veri Tespiti: Tabular verilerdeki (CSV/Excel) "NaN" veya boş hücre kavra
 ## 3. Altyapı Hazırlığı ve Yöntemlerin Belirlenmesi
 
 İlgili Görseller: loss_curve.png, confusion_matrix.png
+
+![Eğitim Kayıp Grafiği](./loss_curve.png)
+
+![Karmaşıklık Matrisi](./confusion_matrix.png)
 
 Faz 1 tebligatında istenen "Kullanılacak metotların/mimarilerin belirlenmesi" isteğinin sadece teoride kalmadığını, pratik kod mimarisinin (pipeline) uçtan uca çalıştığını ispatlamaktır.
 
