@@ -1,4 +1,5 @@
-# Buradaki yazılan herşey Faz1.md isimli dosyanın devamı niteliğindedir. Faz1 i ve burada yer alan uyarıları okumanız gerekmektedir. Eğer burayı okuyup, uyguluyorsanız Faz1.md dosyasını okuduğunuzu peşinen kabul etmiş sayılmaktasınız. 
+# Buradaki yazılan herşey Faz1.md isimli dosyanın devamı niteliğindedir. Faz1 i ve burada yer alan uyarıları okumanız gerekmektedir. Eğer burayı okuyup, uyguluyorsanız README.md ve Faz1.md dosyasını okuduğunuzu peşinen kabul etmiş sayılmaktasınız. 
+
 # Proje 2.Faz İlerleme Durumum
 
 **Proje Başlığı:** Göğüs Radyografilerinde Görüntü Sınıflandırması: Uzamsal Özellikleri Kullanan Derin Öğrenme Modelleri ile Klasik Makine Öğrenmesi Yaklaşımlarının Karşılaştırılması  
